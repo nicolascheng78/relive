@@ -1,21 +1,15 @@
-The five ReLive examples are silent excerpts from videos licensed under the Pexels License.
+The three sample moments use silent excerpts of videos under the Pexels License.
 https://www.pexels.com/license/
 
-Swell by Daniel Torobekov
-https://www.pexels.com/video/thrilling-ocean-waves-captured-with-surfers-39123182/
+Lake jump by Luis Vargas
+https://www.pexels.com/video/energetic-dog-leaping-into-lake-outdoors-28860202/
 
-Golden retriever by Gabrielli Pereira
-https://www.pexels.com/video/cheerful-golden-retriever-in-cozy-room-29477854/
+Inside the wave by Luke Cromwell
+https://www.pexels.com/video/exhilarating-surfing-at-tropical-beach-30378949/
 
-Beach at sunset by Zenia Diamond
-https://www.pexels.com/video/young-woman-strolling-on-beach-at-sunset-30761277/
+Fireworks by WeStarMoney Rec
+https://www.pexels.com/video/a-person-taking-a-photo-of-fireworks-with-a-cell-phone-27790932/
 
-Lake Oeschinen by Ali Büyükkahraman
-https://www.pexels.com/video/scenic-rowing-on-lake-oeschinen-switzerland-38087693/
+The ReLive screens and interactive demo also use sample photos from Unsplash. Source links are embedded in demo.html.
 
-Sparklers by Vitaly Gariev
-https://www.pexels.com/video/group-celebrating-with-sparklers-at-sunset-31948670/
-
-The example app screenshots and interactive demo use sample photos from Unsplash
-and the MDN CC0 flower video. Source links are embedded in demo.html.
-DM Sans, Instrument Serif and Caveat are distributed with their SIL Open Font licenses.
+Instrument Sans and IBM Plex Mono are distributed with their SIL Open Font licenses.

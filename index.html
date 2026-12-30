@@ -1,78 +1,168 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ReLive — Live Photo backup for Mac</title>
-<meta name="description" content="Reunite your original iPhone photos and videos on your Mac. Archive 100 Live Photos for free or go Unlimited for $3.99 once.">
-<meta name="theme-color" content="#fffefa">
-<link rel="icon" href="assets/mark.svg">
-<link rel="preload" href="assets/sans.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="assets/serif.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script defer src="store.js"></script>
-<script defer src="site.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReLive for Mac — Live Photos on your drive</title>
+  <meta name="description" content="Open the original photo and video from your iPhone together. Play and back up Live Photos on an external drive with ReLive for Mac. Archive your first 100 free.">
+  <meta property="og:title" content="ReLive for Mac — Live Photos on your drive">
+  <meta property="og:description" content="Play the original HEIC and MOV together and back up both in a single .relive file. Your first 100 backups are free.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nicolascheng78.github.io/relive/">
+  <meta property="og:image" content="https://nicolascheng78.github.io/relive/assets/lake.jpg">
+  <meta property="og:image:alt" content="A dog leaping into a lake, just before the splash.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#10110f">
+  <link rel="icon" href="assets/mark.svg?v=2">
+  <link rel="preload" href="assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/lake.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="store.js"></script>
+  <script defer src="site.js?v=2"></script>
 </head>
 <body id="home">
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 1.5 2 1.5h12q2 0 2-1.5v-4"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
 <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.1.5c.1 1.5-.5 2.9-1.4 3.9-.8 1-2.4 1.9-3.8 1.7-.2-1.4.6-3 1.4-3.9.9-1 2.5-1.8 3.8-1.7ZM21.4 17c-.5 1.3-.8 1.9-1.6 3.1-1.1 1.7-2.6 3.7-4.4 3.6-1.6 0-2.1-1-4.1-1s-2.6 1-4.2 1C5.4 23.6 4 21.8 3 20.1.1 15.7-.2 10.5 2 8.2c1.4-1.5 3.3-2.2 5.1-2.1 1.8 0 3.1 1.1 4.3 1.1 1.3 0 3.3-1.4 5.4-1.2 1 .1 3.1.4 4.5 2.5-4.1 2.4-3.5 7.1.1 8.5Z" transform="translate(1)"/></symbol>
 <symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" stroke-dasharray=".3 2.7"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/></symbol>
 <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
-<symbol id="unlimited" viewBox="0 0 24 24"><path d="M12 12C8.7 8 7.8 6.6 5.5 6.6a5.4 5.4 0 0 0 0 10.8c4.4 0 8.4-10.8 13-10.8a5.4 5.4 0 0 1 0 10.8c-2.4 0-3.9-2.3-6.5-5.4Z"/></symbol>
-</svg>
-<header class="shell">
-<a href="#home" class="logo"><img alt="" src="assets/mark.svg">ReLive</a>
-<nav id="nav" aria-label="Main"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-<button class="btn dark small" data-download><svg><use href="#download"/></svg>Download</button>
-<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
-</header>
-<main>
-<section class="hero" aria-labelledby="headline">
-<h1 id="headline">Keep your Live Photos<br><em>in motion.<svg viewBox="0 0 360 28" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffca3a" stroke="none" d="M3 20Q116 -7 287 5Q345 10 357 18Q361 24 345 21Q184 4 13 27Q-3 29 3 20"/></svg></em></h1>
-<p>An iPhone export can split a Live Photo into a photo and a video.<br> ReLive pairs them again so you can play and save them on your Mac.</p>
-<div class="actions"><button class="btn yellow" data-download><svg><use href="#apple"/></svg>Download for Mac</button><button class="btn border" data-buy>Get Unlimited <span class="dot">·</span> $3.99</button></div>
-<div class="hint">First 100 Live Photos free <b>·</b> No subscription</div>
-<div class="stage">
-<div class="note" aria-hidden="true">Press &amp; hold
-<svg viewBox="0 0 112 64"><path d="M107 3C94 33 45 42 51 24C57 8 87 40 5 54M17 42 4 54 21 60"/></svg></div>
-<div class="fan" role="group" aria-label="Sample moments. Press and hold any photo, or tap to play a three-second video."></div>
-<div id="reel-notice" role="status"></div>
-</div>
-</section>
-<section class="walk shell" id="how">
-<div class="intro"><span class="eyebrow">How it works</span><h2>One Live Photo, <em>two files.</em></h2></div>
-<div class="tour">
-<div class="steps">
-<button data-view="pairs" aria-pressed="true"><span>01</span><strong>Find your pairs</strong><small>Choose a folder from your Mac or external drive. ReLive matches original HEIC or JPEG photos with their MOV clips.</small></button>
-<button data-view="library" aria-pressed="false"><span>02</span><strong>Play and back up</strong><small>Click to play. Save both originals together in a single .relive file, with no re-encoding.</small></button>
-<button data-view="restore" aria-pressed="false"><span>03</span><strong>Restore to Photos</strong><small>Add a compatible pair to Apple Photos on your Mac. With iCloud Photos, press and hold on your iPhone after syncing.</small></button>
-<a class="demoLink" href="demo.html" target="_blank" rel="noopener">Try the interactive demo <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-</div>
-<div class="preview"><img id="screen" src="assets/pairs.png" loading="lazy" alt="Matched photos and videos in ReLive"></div>
-</div>
-</section>
-<section class="pricing" id="pricing"><div class="shell">
-<div class="intro"><span class="eyebrow">Pricing</span><h2>Your first 100 <em>are free.</em></h2><p>After that, one payment covers as many as your drive can hold.</p></div>
-<div class="tiers">
-<article><div class="plan"><svg><use href="#live"/></svg>Free</div>
-<div class="price">$0 <small>Free to start</small></div><ul><li>Archive up to 100 unique Live Photos</li><li>Play and restore compatible pairs</li><li>Verify your archived files</li></ul>
-<button class="btn dark" data-download><svg><use href="#apple"/></svg>Download for Mac</button></article>
-<article class="pro"><div class="plan"><svg><use href="#unlimited"/></svg>Unlimited</div>
-<div class="price">$3.99 <small>USD · Pay once</small></div><ul><li>Archive unlimited Live Photos</li><li>All Free features included</li><li>License key delivered by email</li></ul>
-<button class="btn yellow" data-buy>Get Unlimited<svg><use href="#arrow"/></svg></button></article>
-</div></div></section>
-<section class="faq shell" id="faq"><div class="intro"><span class="eyebrow">FAQ</span><h2>Good to <em>know.</em></h2></div>
-<div>
-<details><summary>What counts toward my 100 free Live Photos?</summary><p>Each unique photo and video pair you successfully archive counts once on this Mac, across all folders. Archiving the exact same originals again uses no extra space in your allowance. Deleting an archive doesn’t reset the count.</p></details>
-<details><summary>What happens when I reach 100?</summary><p>You keep access to your photos. You can still play, verify, and restore them. Upgrade to Unlimited for US$3.99 once to archive more unique pairs. There’s no subscription.</p></details>
-<details><summary>How do I activate Unlimited?</summary><p>After checkout, Lemon Squeezy sends your license key by email. In ReLive on your Mac, open License, paste the key, and select Activate. Activate online and reconnect at least once every 30 days for a license check.</p></details>
-<details><summary>Can I get my Live Photos back on my iPhone?</summary><p>Use Add to Photos in ReLive. Check for the LIVE badge in Photos on your Mac, then sync through iCloud Photos with the same Apple Account. You need both original files with their pairing information intact. Test one photo before relying on your backup.</p></details>
-<details><summary>Do my photos leave my Mac?</summary><p>ReLive processes your photos locally. You choose the drive. Only license information goes to Lemon Squeezy for activation and validation. Apple Photos may sync your library if iCloud Photos is enabled.</p></details>
-<details><summary>Which computers are supported?</summary><p>The current preview is for macOS 12 or later on Intel and Apple silicon. A Windows version is not available yet.</p></details>
-</div></section>
-</main>
-<footer class="shell"><a class="logo" href="#home"><img src="assets/mark.svg" alt="">ReLive</a><span>© 2026 ReLive</span><a href="#pricing">Pricing</a><button data-license>License help</button><button data-privacy>Privacy</button></footer>
-<dialog id="modal" aria-labelledby="title"><button class="close" aria-label="Close"><svg><use href="#x"/></svg></button><div id="content"></div></dialog>
-</body></html>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6.5 5H19v12.5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3c0-1 1-1.5 1.9-1L22 11c.8.5.8 1.5 0 2L6.9 22c-.9.5-1.9 0-1.9-1z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 2h6v20H4zM14 2h6v20h-6z"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="10" r="1.5"/><path d="m4 19 4-4 3 2 5-6 5 6"/></symbol>
+    <symbol id="movie" viewBox="0 0 24 24"><rect x="1.5" y="5.5" width="14" height="13" rx="3"/><path d="m16 10 6-3v10l-6-3"/></symbol>
+  </svg>
+  <a class="skip" href="#how">Skip the sample</a>
+  <main>
+    <section class="hero" aria-labelledby="headline" data-scene="lake">
+      <div class="frame">
+        <img id="still" src="assets/lake.jpg" alt="A dog suspended in midair on its way into a mountain lake." fetchpriority="high">
+        <video id="clip" muted playsinline preload="none" disablepictureinpicture aria-hidden="true"></video>
+      </div>
+      <header>
+        <a href="#home" class="brand"><img src="assets/mark.svg?v=2" alt="">ReLive</a>
+        <nav id="nav" aria-label="Main">
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a data-demo href="demo.html?v=2#lake" target="_blank" rel="noopener" class="demo">Try the demo <svg aria-hidden="true"><use href="#external"/></svg></a>
+        <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+      </header>
+      <div class="intro">
+        <h1 id="headline">Live Photos<br>on your drive.</h1>
+        <p>ReLive pairs the HEIC and MOV files from your iPhone. Play them together on your Mac and save both originals in one archive.</p>
+        <div class="offer">
+          <button class="action" data-download><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</button>
+          <a href="#pricing">100 free backups</a>
+        </div>
+      </div>
+      <button id="hold" aria-label="Play the sample Live Photo. Press and hold, or tap to play once.">
+        <span><svg aria-hidden="true"><use href="#live"/></svg><span id="prompt">Press &amp; hold</span></span>
+      </button>
+      <div class="deck" role="group" aria-label="Sample Live Photos">
+        <div class="readout">
+          <button id="toggle" aria-label="Play sample"><svg aria-hidden="true"><use href="#play"/></svg></button>
+          <output id="counter" for="timeline" aria-live="off">00:01.50</output>
+        </div>
+        <div class="strip">
+          <div class="thumbnails" aria-hidden="true"></div>
+          <div class="needle" aria-hidden="true"></div>
+          <input id="timeline" type="range" aria-label="Scrub the three-second sample" min="0" max="300" value="150" step="1">
+        </div>
+        <div class="advance">
+          <button id="prev" aria-label="Previous sample"><svg aria-hidden="true"><use href="#left"/></svg></button>
+          <span id="count" aria-hidden="true">01 <span>/</span> 03</span>
+          <button id="next" aria-label="Next sample"><svg aria-hidden="true"><use href="#right"/></svg></button>
+        </div>
+        <span class="sr" role="status" id="announce"></span>
+      </div>
+    </section>
+    <section id="how" class="paper" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="how-title">How it works</h2>
+          <a class="textlink" data-demo href="demo.html?v=2#lake" target="_blank" rel="noopener">Try it with this photo <svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="tour">
+          <div class="steps">
+            <button data-view="pairs" aria-pressed="true" aria-controls="screen">
+              <span>01</span><strong>Open a folder</strong>
+              <small>Click <b>Open HEIC + MOV</b> and scan the folder on your drive. ReLive matches each original photo to its video. Click a thumbnail to play it.</small>
+            </button>
+            <button data-view="library" aria-pressed="false" aria-controls="screen">
+              <span>02</span><strong>Save both originals</strong>
+              <small>Click <b>Save to Archive</b> to keep both files together in one <code>.relive</code> archive, with no conversion. Run <b>Verify Files</b> to check the backup.</small>
+            </button>
+            <button data-view="restore" aria-pressed="false" aria-controls="screen">
+              <span>03</span><strong>Restore to your iPhone</strong>
+              <small>Choose <b>Add to Photos</b> on your Mac. Check for the LIVE badge, then let iCloud Photos sync to your iPhone. Press and hold to play it there.</small>
+            </button>
+          </div>
+          <figure class="example">
+            <a class="mac" data-demo href="demo.html?v=2#lake" target="_blank" rel="noopener" aria-label="Open this sample in the interactive ReLive demo">
+              <img id="screen" width="1100" height="740" loading="lazy" src="assets/pairs.png?v=2" alt="ReLive on Mac showing eight matched photo and video pairs on a drive.">
+            </a>
+            <figcaption id="recipe" aria-live="polite">
+              <span><svg aria-hidden="true"><use href="#photo"/></svg><span id="imageName">IMG_8404.HEIC</span></span>
+              <span class="join">+</span>
+              <span><svg aria-hidden="true"><use href="#movie"/></svg><span id="movieName">IMG_8404.MOV</span></span>
+              <svg class="equals" aria-label="saved as"><use href="#arrow"/></svg>
+              <span id="archiveName">IMG_8404.relive</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="paper" aria-labelledby="price-title">
+      <div class="wrap split">
+        <h2 id="price-title">Pricing</h2>
+        <div>
+          <div class="plans">
+            <div class="plan">
+              <h3>Free</h3>
+              <p>Archive 100 Live Photos</p>
+              <span class="price">$0</span>
+              <button class="textlink" data-download>Download for Mac <svg aria-hidden="true"><use href="#download"/></svg></button>
+            </div>
+            <div class="plan">
+              <h3>Unlimited</h3>
+              <p>Unlimited Live Photo backups</p>
+              <span class="price">US$3.99 <small>one time</small></span>
+              <button class="textlink" data-buy><span id="sales">Coming soon</span> <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <p class="after">You can still play, verify and restore your photos for free after your 100th backup.</p>
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="paper" aria-labelledby="faq-title">
+      <div class="wrap split">
+        <h2 id="faq-title">FAQ</h2>
+        <div>
+          <details><summary>Which files do I need from my iPhone?</summary><p>Keep both unmodified originals from your iPhone. Each Live Photo needs a HEIC, HEIF or JPEG image and its companion MOV video. A matching filename alone can’t replace missing motion or pairing data.</p></details>
+          <details><summary>Will it still be a Live Photo on my iPhone?</summary><p>With a compatible original pair, use <b>Add to Photos</b> on your Mac. Check the LIVE badge and motion in Photos, then sync using iCloud Photos with the same Apple Account on both devices. Once it appears on your iPhone, press and hold. Copying a <code>.relive</code> file over USB won’t import it into Photos.</p><p>Try one pair first. Keep a separate backup of your original files.</p></details>
+          <details><summary>What counts toward the free 100?</summary><p>Each unique photo and video pair counts once when you successfully archive it. The count applies across folders for your user account on this Mac. Saving the exact same originals again uses no extra slot. Deleting an archive won’t reset your count.</p></details>
+          <details><summary>How do I activate Unlimited?</summary><p id="availability">Sales haven’t opened yet. The preview includes 100 free backups.</p><p>After checkout, Lemon Squeezy emails you a license key. Open <b>License</b> in ReLive, paste the key and choose <b>Activate</b>. Connect to the internet for activation and at least once every 30 days to verify your license.</p></details>
+          <details><summary>Do my photos leave my Mac?</summary><p>ReLive works locally with your Mac and the drives you choose. If you add photos to Apple Photos with iCloud Photos enabled, Apple syncs them to your library. ReLive only contacts Lemon Squeezy for licensing.</p></details>
+          <details><summary>Can I use ReLive on Windows?</summary><p>The current preview is for macOS 12 or later, on Apple silicon and Intel Macs. There’s no Windows version yet.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="#home" class="brand"><img src="assets/mark.svg?v=2" alt="">ReLive</a>
+    <button data-license>License help</button>
+    <button data-privacy>Privacy</button>
+    <a href="assets/Credits.txt" target="_blank" rel="noopener">Credits</a>
+    <span>© 2026 ReLive</span>
+  </footer>
+  <dialog id="modal" aria-labelledby="title">
+    <button class="close" aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>
