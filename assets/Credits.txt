@@ -1,0 +1,21 @@
+The five ReLive examples are silent excerpts from videos licensed under the Pexels License.
+https://www.pexels.com/license/
+
+Swell by Daniel Torobekov
+https://www.pexels.com/video/thrilling-ocean-waves-captured-with-surfers-39123182/
+
+Golden retriever by Gabrielli Pereira
+https://www.pexels.com/video/cheerful-golden-retriever-in-cozy-room-29477854/
+
+Beach at sunset by Zenia Diamond
+https://www.pexels.com/video/young-woman-strolling-on-beach-at-sunset-30761277/
+
+Lake Oeschinen by Ali Büyükkahraman
+https://www.pexels.com/video/scenic-rowing-on-lake-oeschinen-switzerland-38087693/
+
+Sparklers by Vitaly Gariev
+https://www.pexels.com/video/group-celebrating-with-sparklers-at-sunset-31948670/
+
+The example app screenshots and interactive demo use sample photos from Unsplash
+and the MDN CC0 flower video. Source links are embedded in demo.html.
+DM Sans, Instrument Serif and Caveat are distributed with their SIL Open Font licenses.

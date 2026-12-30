@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+ <defs>
+  <linearGradient id="plate" x1=".15" y1="0" x2=".72" y2="1">
+   <stop stop-color="#434347"/><stop offset=".43" stop-color="#29292c"/><stop offset="1" stop-color="#0d0e12"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2=".45" y2="1">
+   <stop stop-color="#ffffff" stop-opacity=".34"/><stop offset="1" stop-color="#ffffff" stop-opacity=".07"/>
+  </linearGradient>
+  <linearGradient id="gold" x1=".25" y1="0" x2=".65" y2="1">
+   <stop stop-color="#fff2a6"/><stop offset=".5" stop-color="#ffce52"/><stop offset="1" stop-color="#ff991b"/>
+  </linearGradient>
+  <radialGradient id="iris" cx=".34" cy=".21" r=".86">
+   <stop stop-color="#fff49c"/><stop offset=".56" stop-color="#ffcb49"/><stop offset="1" stop-color="#ff931f"/>
+  </radialGradient>
+  <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6" color-interpolation-filters="sRGB">
+   <feGaussianBlur stdDeviation="20"/>
+  </filter>
+  <path id="base" d="M392 100h240c105 0 167 11 221 65 55 55 71 122 71 227v240c0 113-15 178-70 231-56 55-120 61-222 61H392c-102 0-166-6-222-61-55-53-70-118-70-231V392c0-105 16-172 71-227 54-54 116-65 221-65Z"/>
+ </defs>
+ <use href="#base" transform="translate(0 18)" fill="#000000" opacity=".25" filter="url(#shadow)"/>
+ <use href="#base" fill="url(#plate)" stroke="url(#shine)" stroke-width="5"/>
+ <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="54">
+  <path d="M503 219a302 302 0 1 0 302 302"/>
+  <path d="M699 521a196 196 0 1 1-196-196"/>
+ </g>
+ <circle cx="503" cy="521" r="111" fill="url(#iris)"/>
+ <path d="M721 177c20 88 35 105 124 124-89 19-104 34-124 124-19-90-35-105-124-124 89-19 105-36 124-124Z" fill="url(#gold)"/>
+</svg>
